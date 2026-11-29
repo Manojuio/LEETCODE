@@ -1,40 +1,37 @@
 class Solution {
-    
+    int[] positions;
+    int[] revenue;
+    int gap ;
+    int boost;
     public long maxRevenue(int[] positions, int[] revenue, int gap, int boost) {
+        this.positions=positions;
+        this.revenue=revenue;
+        this.gap=gap;
+        this.boost=boost;
        Long[][][] dp = new Long[positions.length][2][2];
-        return f(0, 0, 0, positions, revenue, gap, boost,dp);
+        return f(0, 0, 0,dp);
     }
 
-    private long f(int i, int used, int p,
-                   int[] positions, int[] revenue, int gap, int boost,Long[][][]dp) {
-        if (i >= positions.length) {
-            return 0;
+    public long f(int i,int u,int p,Long[][][]dp){
+        if(i>=positions.length) return 0;
+        if(dp[i][u][p]!=null)return dp[i][u][p];
+        long ans =f(i+1,u,p,dp);
+        int n1 = nextIdx(i,gap);
+        ans = Math.max(ans,revenue[i]+f(n1,u,1,dp));
+        if(u==0){
+            int n2 = nextIdx(i,2L*gap);
+            ans = Math.max(ans,revenue[i]+f(n2,u,0,dp));
         }
-        if(dp[i][used][p]!=null) return dp[i][used][p];
-
-        long ans = f(i + 1, used, p, positions, revenue, gap, boost,dp);
-
-        // 2. Pick Normal at i (next billboard is Normal -> jump gap, set p = 1)
-        int next1 = nextIdx(positions, i, gap);
-        ans = Math.max(ans, revenue[i] + f(next1, used, 1, positions, revenue, gap, boost,dp));
-
-        // 3. Pick Normal at i (clear 2*gap so next billboard CAN be Digital -> set p = 0)
-        if (used == 0) {
-            int next2 = nextIdx(positions, i, 2L * gap);
-            ans = Math.max(ans, revenue[i] + f(next2, used, 0, positions, revenue, gap, boost,dp));
+       if(u==0 && p==0){
+            int n2 = nextIdx(i,2L*gap);
+            ans = Math.max(ans,(long)boost*revenue[i]+f(n2,1,0,dp));
         }
-
-        // 4. Pick Digital at i (allowed only if used == 0 AND p == 0)
-        if (used == 0 && p == 0) {
-            int next2 = nextIdx(positions, i, 2L * gap);
-            ans = Math.max(ans, (long) revenue[i] * boost + f(next2, 1, 0, positions, revenue, gap, boost,dp));
-        }
-
-        return dp[i][used][p]= ans;
+        return dp[i][u][p]=ans;
     }
+    
 
     // Binary search: smallest index > i where positions[idx] >= positions[i] + dist
-    private int nextIdx(int[] positions, int i, long dist) {
+    private int nextIdx( int i, long dist) {
         int low = i + 1, high = positions.length;
         long target = (long) positions[i] + dist;
         while (low < high) {
