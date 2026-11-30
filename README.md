@@ -50,6 +50,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Manojuio/LEETCODE/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1331-rank-transform-of-an-array](https://github.com/Manojuio/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manojuio/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Manojuio/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 | [1512-number-of-good-pairs](https://github.com/Manojuio/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Manojuio/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Manojuio/LEETCODE/tree/master/1584-min-cost-to-connect-all-points) |
@@ -106,6 +107,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0001-two-sum](https://github.com/Manojuio/LEETCODE/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Manojuio/LEETCODE/tree/master/0217-contains-duplicate) |
 | [1331-rank-transform-of-an-array](https://github.com/Manojuio/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/Manojuio/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 | [1399-count-largest-group](https://github.com/Manojuio/LEETCODE/tree/master/1399-count-largest-group) |
 | [1512-number-of-good-pairs](https://github.com/Manojuio/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/Manojuio/LEETCODE/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
@@ -380,6 +382,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manojuio/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Manojuio/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
