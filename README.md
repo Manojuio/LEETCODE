@@ -58,6 +58,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1584-min-cost-to-connect-all-points](https://github.com/Manojuio/LEETCODE/tree/master/1584-min-cost-to-connect-all-points) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Manojuio/LEETCODE/tree/master/1648-sell-diminishing-valued-colored-balls) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Manojuio/LEETCODE/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Manojuio/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Manojuio/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Manojuio/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/Manojuio/LEETCODE/tree/master/2373-largest-local-values-in-a-matrix) |
@@ -194,6 +195,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Manojuio/LEETCODE/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1387-sort-integers-by-the-power-value](https://github.com/Manojuio/LEETCODE/tree/master/1387-sort-integers-by-the-power-value) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Manojuio/LEETCODE/tree/master/1648-sell-diminishing-valued-colored-balls) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Manojuio/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Manojuio/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/Manojuio/LEETCODE/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Manojuio/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -215,6 +217,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1382-balance-a-binary-search-tree](https://github.com/Manojuio/LEETCODE/tree/master/1382-balance-a-binary-search-tree) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Manojuio/LEETCODE/tree/master/1648-sell-diminishing-valued-colored-balls) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Manojuio/LEETCODE/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Manojuio/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Manojuio/LEETCODE/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Manojuio/LEETCODE/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Manojuio/LEETCODE/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -394,6 +397,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [0274-h-index](https://github.com/Manojuio/LEETCODE/tree/master/0274-h-index) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Manojuio/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Design
 |  |
 | ------- |
