@@ -58,6 +58,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1584-min-cost-to-connect-all-points](https://github.com/Manojuio/LEETCODE/tree/master/1584-min-cost-to-connect-all-points) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Manojuio/LEETCODE/tree/master/1648-sell-diminishing-valued-colored-balls) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Manojuio/LEETCODE/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Manojuio/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Manojuio/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Manojuio/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -157,6 +158,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Manojuio/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1641-count-sorted-vowel-strings](https://github.com/Manojuio/LEETCODE/tree/master/1641-count-sorted-vowel-strings) |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/Manojuio/LEETCODE/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
+| [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
 | [3693-climbing-stairs-ii](https://github.com/Manojuio/LEETCODE/tree/master/3693-climbing-stairs-ii) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Manojuio/LEETCODE/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/Manojuio/LEETCODE/tree/master/3857-minimum-cost-to-split-into-ones) |
@@ -330,6 +332,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/Manojuio/LEETCODE/tree/master/0832-flipping-an-image) |
+| [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Manojuio/LEETCODE/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Manojuio/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Two Pointers
@@ -438,4 +441,40 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/Manojuio/LEETCODE/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1683-invalid-tweets](https://github.com/Manojuio/LEETCODE/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Manojuio/LEETCODE/tree/master/1757-recyclable-and-low-fat-products) |
+## Backtracking
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
+## Bitmask
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
+## Hungarian Algorithm
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
+## Bipartite Graph
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
+## Successive Shortest Path Algorithm
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
+## Matching (Graph)
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
+## Perfect Matching
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
+## Minimum-Cost Flow
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
+## Flow Network
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
 <!---LeetCode Topics End-->
