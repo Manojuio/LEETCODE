@@ -47,6 +47,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Manojuio/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Manojuio/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0695-max-area-of-island](https://github.com/Manojuio/LEETCODE/tree/master/0695-max-area-of-island) |
+| [0704-binary-search](https://github.com/Manojuio/LEETCODE/tree/master/0704-binary-search) |
 | [0832-flipping-an-image](https://github.com/Manojuio/LEETCODE/tree/master/0832-flipping-an-image) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Manojuio/LEETCODE/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Manojuio/LEETCODE/tree/master/1235-maximum-profit-in-job-scheduling) |
@@ -197,6 +198,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [0275-h-index-ii](https://github.com/Manojuio/LEETCODE/tree/master/0275-h-index-ii) |
+| [0704-binary-search](https://github.com/Manojuio/LEETCODE/tree/master/0704-binary-search) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Manojuio/LEETCODE/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Manojuio/LEETCODE/tree/master/1648-sell-diminishing-valued-colored-balls) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Manojuio/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
