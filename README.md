@@ -40,6 +40,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Manojuio/LEETCODE/tree/master/0001-two-sum) |
+| [0035-search-insert-position](https://github.com/Manojuio/LEETCODE/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Manojuio/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0217-contains-duplicate](https://github.com/Manojuio/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0274-h-index](https://github.com/Manojuio/LEETCODE/tree/master/0274-h-index) |
@@ -197,6 +198,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Manojuio/LEETCODE/tree/master/0035-search-insert-position) |
 | [0275-h-index-ii](https://github.com/Manojuio/LEETCODE/tree/master/0275-h-index-ii) |
 | [0704-binary-search](https://github.com/Manojuio/LEETCODE/tree/master/0704-binary-search) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Manojuio/LEETCODE/tree/master/1235-maximum-profit-in-job-scheduling) |
