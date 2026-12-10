@@ -68,6 +68,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [2149-rearrange-array-elements-by-sign](https://github.com/Manojuio/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/Manojuio/LEETCODE/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/Manojuio/LEETCODE/tree/master/2270-number-of-ways-to-split-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Manojuio/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/Manojuio/LEETCODE/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Manojuio/LEETCODE/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/Manojuio/LEETCODE/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
@@ -126,6 +127,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1357-apply-discount-every-n-orders](https://github.com/Manojuio/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 | [1399-count-largest-group](https://github.com/Manojuio/LEETCODE/tree/master/1399-count-largest-group) |
 | [1512-number-of-good-pairs](https://github.com/Manojuio/LEETCODE/tree/master/1512-number-of-good-pairs) |
+| [2295-replace-elements-in-an-array](https://github.com/Manojuio/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/Manojuio/LEETCODE/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Manojuio/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Manojuio/LEETCODE/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -277,6 +279,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [2149-rearrange-array-elements-by-sign](https://github.com/Manojuio/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Manojuio/LEETCODE/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Manojuio/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Manojuio/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/Manojuio/LEETCODE/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [3360-stone-removal-game](https://github.com/Manojuio/LEETCODE/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Manojuio/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
