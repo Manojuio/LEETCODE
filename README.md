@@ -126,6 +126,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | ------- |
 | [0001-two-sum](https://github.com/Manojuio/LEETCODE/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Manojuio/LEETCODE/tree/master/0217-contains-duplicate) |
+| [0763-partition-labels](https://github.com/Manojuio/LEETCODE/tree/master/0763-partition-labels) |
 | [1331-rank-transform-of-an-array](https://github.com/Manojuio/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/Manojuio/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 | [1399-count-largest-group](https://github.com/Manojuio/LEETCODE/tree/master/1399-count-largest-group) |
@@ -150,6 +151,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Manojuio/LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Manojuio/LEETCODE/tree/master/0678-valid-parenthesis-string) |
+| [0763-partition-labels](https://github.com/Manojuio/LEETCODE/tree/master/0763-partition-labels) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Manojuio/LEETCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Manojuio/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/Manojuio/LEETCODE/tree/master/1061-lexicographically-smallest-equivalent-string) |
@@ -244,6 +246,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Manojuio/LEETCODE/tree/master/0678-valid-parenthesis-string) |
+| [0763-partition-labels](https://github.com/Manojuio/LEETCODE/tree/master/0763-partition-labels) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Manojuio/LEETCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Manojuio/LEETCODE/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Manojuio/LEETCODE/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
@@ -377,6 +380,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Two Pointers
 |  |
 | ------- |
+| [0763-partition-labels](https://github.com/Manojuio/LEETCODE/tree/master/0763-partition-labels) |
 | [0832-flipping-an-image](https://github.com/Manojuio/LEETCODE/tree/master/0832-flipping-an-image) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Manojuio/LEETCODE/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Manojuio/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
