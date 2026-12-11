@@ -69,6 +69,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [2256-minimum-average-difference](https://github.com/Manojuio/LEETCODE/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/Manojuio/LEETCODE/tree/master/2270-number-of-ways-to-split-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Manojuio/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
+| [2367-number-of-arithmetic-triplets](https://github.com/Manojuio/LEETCODE/tree/master/2367-number-of-arithmetic-triplets) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/Manojuio/LEETCODE/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Manojuio/LEETCODE/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/Manojuio/LEETCODE/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
@@ -129,6 +130,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1399-count-largest-group](https://github.com/Manojuio/LEETCODE/tree/master/1399-count-largest-group) |
 | [1512-number-of-good-pairs](https://github.com/Manojuio/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/Manojuio/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
+| [2367-number-of-arithmetic-triplets](https://github.com/Manojuio/LEETCODE/tree/master/2367-number-of-arithmetic-triplets) |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/Manojuio/LEETCODE/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Manojuio/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Manojuio/LEETCODE/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -231,6 +233,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Enumeration
 |  |
 | ------- |
+| [2367-number-of-arithmetic-triplets](https://github.com/Manojuio/LEETCODE/tree/master/2367-number-of-arithmetic-triplets) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Manojuio/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Manojuio/LEETCODE/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/Manojuio/LEETCODE/tree/master/4010-maximize-pair-strength-using-gcd) |
@@ -373,6 +376,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | ------- |
 | [0832-flipping-an-image](https://github.com/Manojuio/LEETCODE/tree/master/0832-flipping-an-image) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Manojuio/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2367-number-of-arithmetic-triplets](https://github.com/Manojuio/LEETCODE/tree/master/2367-number-of-arithmetic-triplets) |
 | [2396-strictly-palindromic-number](https://github.com/Manojuio/LEETCODE/tree/master/2396-strictly-palindromic-number) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Manojuio/LEETCODE/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3794-reverse-string-prefix](https://github.com/Manojuio/LEETCODE/tree/master/3794-reverse-string-prefix) |
