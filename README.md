@@ -159,6 +159,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [2788-split-strings-by-separator](https://github.com/Manojuio/LEETCODE/tree/master/2788-split-strings-by-separator) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Manojuio/LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Manojuio/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3794-reverse-string-prefix](https://github.com/Manojuio/LEETCODE/tree/master/3794-reverse-string-prefix) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Manojuio/LEETCODE/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Manojuio/LEETCODE/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Dynamic Programming
@@ -374,6 +375,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [2149-rearrange-array-elements-by-sign](https://github.com/Manojuio/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2396-strictly-palindromic-number](https://github.com/Manojuio/LEETCODE/tree/master/2396-strictly-palindromic-number) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Manojuio/LEETCODE/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3794-reverse-string-prefix](https://github.com/Manojuio/LEETCODE/tree/master/3794-reverse-string-prefix) |
 ## Brainteaser
 |  |
 | ------- |
