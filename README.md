@@ -65,6 +65,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1879-minimum-xor-sum-of-two-arrays](https://github.com/Manojuio/LEETCODE/tree/master/1879-minimum-xor-sum-of-two-arrays) |
 | [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Manojuio/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2079-watering-plants](https://github.com/Manojuio/LEETCODE/tree/master/2079-watering-plants) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Manojuio/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Manojuio/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/Manojuio/LEETCODE/tree/master/2256-minimum-average-difference) |
@@ -295,6 +296,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/Manojuio/LEETCODE/tree/master/0832-flipping-an-image) |
+| [2079-watering-plants](https://github.com/Manojuio/LEETCODE/tree/master/2079-watering-plants) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Manojuio/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Manojuio/LEETCODE/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Manojuio/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
