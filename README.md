@@ -189,6 +189,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/Manojuio/LEETCODE/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Manojuio/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/Manojuio/LEETCODE/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
 | [3693-climbing-stairs-ii](https://github.com/Manojuio/LEETCODE/tree/master/3693-climbing-stairs-ii) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Manojuio/LEETCODE/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/Manojuio/LEETCODE/tree/master/3857-minimum-cost-to-split-into-ones) |
@@ -332,6 +333,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Manojuio/LEETCODE/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/Manojuio/LEETCODE/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Manojuio/LEETCODE/tree/master/2658-maximum-number-of-fish-in-a-grid) |
+| [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/Manojuio/LEETCODE/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Manojuio/LEETCODE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
@@ -479,6 +481,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [1387-sort-integers-by-the-power-value](https://github.com/Manojuio/LEETCODE/tree/master/1387-sort-integers-by-the-power-value) |
+| [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/Manojuio/LEETCODE/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
 ## Minimum Spanning Tree
 |  |
 | ------- |
