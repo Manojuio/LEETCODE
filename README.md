@@ -51,6 +51,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0695-max-area-of-island](https://github.com/Manojuio/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/Manojuio/LEETCODE/tree/master/0704-binary-search) |
 | [0832-flipping-an-image](https://github.com/Manojuio/LEETCODE/tree/master/0832-flipping-an-image) |
+| [0848-shifting-letters](https://github.com/Manojuio/LEETCODE/tree/master/0848-shifting-letters) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Manojuio/LEETCODE/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Manojuio/LEETCODE/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1331-rank-transform-of-an-array](https://github.com/Manojuio/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
@@ -156,6 +157,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0032-longest-valid-parentheses](https://github.com/Manojuio/LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Manojuio/LEETCODE/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/Manojuio/LEETCODE/tree/master/0763-partition-labels) |
+| [0848-shifting-letters](https://github.com/Manojuio/LEETCODE/tree/master/0848-shifting-letters) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Manojuio/LEETCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Manojuio/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/Manojuio/LEETCODE/tree/master/1061-lexicographically-smallest-equivalent-string) |
@@ -442,6 +444,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Prefix Sum
 |  |
 | ------- |
+| [0848-shifting-letters](https://github.com/Manojuio/LEETCODE/tree/master/0848-shifting-letters) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manojuio/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Manojuio/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Manojuio/LEETCODE/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
