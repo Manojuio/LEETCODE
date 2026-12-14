@@ -68,6 +68,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Manojuio/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2079-watering-plants](https://github.com/Manojuio/LEETCODE/tree/master/2079-watering-plants) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Manojuio/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Manojuio/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2105-watering-plants-ii](https://github.com/Manojuio/LEETCODE/tree/master/2105-watering-plants-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Manojuio/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -191,6 +192,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/Manojuio/LEETCODE/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Manojuio/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Manojuio/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/Manojuio/LEETCODE/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
 | [3693-climbing-stairs-ii](https://github.com/Manojuio/LEETCODE/tree/master/3693-climbing-stairs-ii) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Manojuio/LEETCODE/tree/master/3751-total-waviness-of-numbers-in-range-i) |
@@ -354,6 +356,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0059-spiral-matrix-ii](https://github.com/Manojuio/LEETCODE/tree/master/0059-spiral-matrix-ii) |
 | [0695-max-area-of-island](https://github.com/Manojuio/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0832-flipping-an-image](https://github.com/Manojuio/LEETCODE/tree/master/0832-flipping-an-image) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Manojuio/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/Manojuio/LEETCODE/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Manojuio/LEETCODE/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Manojuio/LEETCODE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
