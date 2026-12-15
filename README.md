@@ -106,6 +106,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | ------- |
 | [0231-power-of-two](https://github.com/Manojuio/LEETCODE/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Manojuio/LEETCODE/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Manojuio/LEETCODE/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Manojuio/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Manojuio/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1154-day-of-the-year](https://github.com/Manojuio/LEETCODE/tree/master/1154-day-of-the-year) |
@@ -399,6 +400,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Manojuio/LEETCODE/tree/master/0231-power-of-two) |
+| [0342-power-of-four](https://github.com/Manojuio/LEETCODE/tree/master/0342-power-of-four) |
 | [0832-flipping-an-image](https://github.com/Manojuio/LEETCODE/tree/master/0832-flipping-an-image) |
 | [1879-minimum-xor-sum-of-two-arrays](https://github.com/Manojuio/LEETCODE/tree/master/1879-minimum-xor-sum-of-two-arrays) |
 | [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
@@ -567,4 +569,5 @@ Created with passion for problem solving, clean code, and continuous learning.
 | ------- |
 | [0231-power-of-two](https://github.com/Manojuio/LEETCODE/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Manojuio/LEETCODE/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Manojuio/LEETCODE/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
