@@ -51,6 +51,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0283-move-zeroes](https://github.com/Manojuio/LEETCODE/tree/master/0283-move-zeroes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Manojuio/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Manojuio/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0498-diagonal-traverse](https://github.com/Manojuio/LEETCODE/tree/master/0498-diagonal-traverse) |
 | [0643-maximum-average-subarray-i](https://github.com/Manojuio/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [0695-max-area-of-island](https://github.com/Manojuio/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/Manojuio/LEETCODE/tree/master/0704-binary-search) |
@@ -318,6 +319,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Manojuio/LEETCODE/tree/master/0059-spiral-matrix-ii) |
+| [0498-diagonal-traverse](https://github.com/Manojuio/LEETCODE/tree/master/0498-diagonal-traverse) |
 | [0832-flipping-an-image](https://github.com/Manojuio/LEETCODE/tree/master/0832-flipping-an-image) |
 | [2079-watering-plants](https://github.com/Manojuio/LEETCODE/tree/master/2079-watering-plants) |
 | [2105-watering-plants-ii](https://github.com/Manojuio/LEETCODE/tree/master/2105-watering-plants-ii) |
@@ -372,6 +374,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | ------- |
 | [0048-rotate-image](https://github.com/Manojuio/LEETCODE/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/Manojuio/LEETCODE/tree/master/0059-spiral-matrix-ii) |
+| [0498-diagonal-traverse](https://github.com/Manojuio/LEETCODE/tree/master/0498-diagonal-traverse) |
 | [0695-max-area-of-island](https://github.com/Manojuio/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0832-flipping-an-image](https://github.com/Manojuio/LEETCODE/tree/master/0832-flipping-an-image) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Manojuio/LEETCODE/tree/master/1380-lucky-numbers-in-a-matrix) |
