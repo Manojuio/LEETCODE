@@ -41,6 +41,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | ------- |
 | [0001-two-sum](https://github.com/Manojuio/LEETCODE/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/Manojuio/LEETCODE/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/Manojuio/LEETCODE/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Manojuio/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0059-spiral-matrix-ii](https://github.com/Manojuio/LEETCODE/tree/master/0059-spiral-matrix-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Manojuio/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -109,6 +110,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Manojuio/LEETCODE/tree/master/0048-rotate-image) |
 | [0231-power-of-two](https://github.com/Manojuio/LEETCODE/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Manojuio/LEETCODE/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Manojuio/LEETCODE/tree/master/0342-power-of-four) |
@@ -366,6 +368,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Manojuio/LEETCODE/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/Manojuio/LEETCODE/tree/master/0059-spiral-matrix-ii) |
 | [0695-max-area-of-island](https://github.com/Manojuio/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0832-flipping-an-image](https://github.com/Manojuio/LEETCODE/tree/master/0832-flipping-an-image) |
