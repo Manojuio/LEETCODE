@@ -57,6 +57,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Manojuio/LEETCODE/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Manojuio/LEETCODE/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1331-rank-transform-of-an-array](https://github.com/Manojuio/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
+| [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Manojuio/LEETCODE/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manojuio/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Manojuio/LEETCODE/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1357-apply-discount-every-n-orders](https://github.com/Manojuio/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
@@ -455,6 +456,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/Manojuio/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
+| [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Manojuio/LEETCODE/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Manojuio/LEETCODE/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Manojuio/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Prefix Sum
