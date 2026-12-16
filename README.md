@@ -97,6 +97,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [3693-climbing-stairs-ii](https://github.com/Manojuio/LEETCODE/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Manojuio/LEETCODE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Manojuio/LEETCODE/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Manojuio/LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/Manojuio/LEETCODE/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Manojuio/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Manojuio/LEETCODE/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -204,6 +205,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Manojuio/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/Manojuio/LEETCODE/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
 | [3693-climbing-stairs-ii](https://github.com/Manojuio/LEETCODE/tree/master/3693-climbing-stairs-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Manojuio/LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Manojuio/LEETCODE/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/Manojuio/LEETCODE/tree/master/3857-minimum-cost-to-split-into-ones) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Manojuio/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
