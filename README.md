@@ -182,6 +182,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | ------- |
 | [0012-integer-to-roman](https://github.com/Manojuio/LEETCODE/tree/master/0012-integer-to-roman) |
 | [0032-longest-valid-parentheses](https://github.com/Manojuio/LEETCODE/tree/master/0032-longest-valid-parentheses) |
+| [0065-valid-number](https://github.com/Manojuio/LEETCODE/tree/master/0065-valid-number) |
 | [0242-valid-anagram](https://github.com/Manojuio/LEETCODE/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Manojuio/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Manojuio/LEETCODE/tree/master/0438-find-all-anagrams-in-a-string) |
