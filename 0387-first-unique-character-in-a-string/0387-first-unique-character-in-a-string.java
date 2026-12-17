@@ -12,17 +12,12 @@ class Solution {
             }
         }
        
-        for(char c:mp.keySet()){
-            if(mp.get(c)==1){
-                    ch = c;
-                    break;
-            }
+     for(int i = 0;i<n;i++){
+        char ch = s.charAt(i);
+        if(mp.get(ch)==1){
+            return i;
         }
-        for(int i =0;i<n;i++){
-            if(ch==s.charAt(i)){
-                return i;
-            }
-        }
+     }
         return -1;
     }
 }
