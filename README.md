@@ -150,6 +150,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | ------- |
 | [0001-two-sum](https://github.com/Manojuio/LEETCODE/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Manojuio/LEETCODE/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Manojuio/LEETCODE/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Manojuio/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 | [0763-partition-labels](https://github.com/Manojuio/LEETCODE/tree/master/0763-partition-labels) |
 | [1331-rank-transform-of-an-array](https://github.com/Manojuio/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
@@ -176,6 +177,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Manojuio/LEETCODE/tree/master/0032-longest-valid-parentheses) |
+| [0242-valid-anagram](https://github.com/Manojuio/LEETCODE/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Manojuio/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 | [0678-valid-parenthesis-string](https://github.com/Manojuio/LEETCODE/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/Manojuio/LEETCODE/tree/master/0763-partition-labels) |
@@ -254,6 +256,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Manojuio/LEETCODE/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Manojuio/LEETCODE/tree/master/0242-valid-anagram) |
 | [0274-h-index](https://github.com/Manojuio/LEETCODE/tree/master/0274-h-index) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Manojuio/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Manojuio/LEETCODE/tree/master/1235-maximum-profit-in-job-scheduling) |
