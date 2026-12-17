@@ -67,6 +67,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Manojuio/LEETCODE/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1357-apply-discount-every-n-orders](https://github.com/Manojuio/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Manojuio/LEETCODE/tree/master/1380-lucky-numbers-in-a-matrix) |
+| [1424-diagonal-traverse-ii](https://github.com/Manojuio/LEETCODE/tree/master/1424-diagonal-traverse-ii) |
 | [1512-number-of-good-pairs](https://github.com/Manojuio/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Manojuio/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Manojuio/LEETCODE/tree/master/1584-min-cost-to-connect-all-points) |
@@ -266,6 +267,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1331-rank-transform-of-an-array](https://github.com/Manojuio/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Manojuio/LEETCODE/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1387-sort-integers-by-the-power-value](https://github.com/Manojuio/LEETCODE/tree/master/1387-sort-integers-by-the-power-value) |
+| [1424-diagonal-traverse-ii](https://github.com/Manojuio/LEETCODE/tree/master/1424-diagonal-traverse-ii) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Manojuio/LEETCODE/tree/master/1648-sell-diminishing-valued-colored-balls) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Manojuio/LEETCODE/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Manojuio/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
@@ -460,6 +462,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Manojuio/LEETCODE/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
+| [1424-diagonal-traverse-ii](https://github.com/Manojuio/LEETCODE/tree/master/1424-diagonal-traverse-ii) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Manojuio/LEETCODE/tree/master/1648-sell-diminishing-valued-colored-balls) |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/Manojuio/LEETCODE/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Manojuio/LEETCODE/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
