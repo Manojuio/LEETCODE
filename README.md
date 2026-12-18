@@ -45,6 +45,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0053-maximum-subarray](https://github.com/Manojuio/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0059-spiral-matrix-ii](https://github.com/Manojuio/LEETCODE/tree/master/0059-spiral-matrix-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Manojuio/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0209-minimum-size-subarray-sum](https://github.com/Manojuio/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0216-combination-sum-iii](https://github.com/Manojuio/LEETCODE/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/Manojuio/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0274-h-index](https://github.com/Manojuio/LEETCODE/tree/master/0274-h-index) |
@@ -253,6 +254,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Manojuio/LEETCODE/tree/master/0035-search-insert-position) |
+| [0209-minimum-size-subarray-sum](https://github.com/Manojuio/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/Manojuio/LEETCODE/tree/master/0275-h-index-ii) |
 | [0704-binary-search](https://github.com/Manojuio/LEETCODE/tree/master/0704-binary-search) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Manojuio/LEETCODE/tree/master/1235-maximum-profit-in-job-scheduling) |
@@ -492,6 +494,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Sliding Window
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Manojuio/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Manojuio/LEETCODE/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0643-maximum-average-subarray-i](https://github.com/Manojuio/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Manojuio/LEETCODE/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -501,6 +504,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Manojuio/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0848-shifting-letters](https://github.com/Manojuio/LEETCODE/tree/master/0848-shifting-letters) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manojuio/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Manojuio/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
