@@ -154,6 +154,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | ------- |
 | [0001-two-sum](https://github.com/Manojuio/LEETCODE/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/Manojuio/LEETCODE/tree/master/0012-integer-to-roman) |
+| [0076-minimum-window-substring](https://github.com/Manojuio/LEETCODE/tree/master/0076-minimum-window-substring) |
 | [0217-contains-duplicate](https://github.com/Manojuio/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Manojuio/LEETCODE/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Manojuio/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
@@ -185,6 +186,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0012-integer-to-roman](https://github.com/Manojuio/LEETCODE/tree/master/0012-integer-to-roman) |
 | [0032-longest-valid-parentheses](https://github.com/Manojuio/LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [0065-valid-number](https://github.com/Manojuio/LEETCODE/tree/master/0065-valid-number) |
+| [0076-minimum-window-substring](https://github.com/Manojuio/LEETCODE/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/Manojuio/LEETCODE/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Manojuio/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Manojuio/LEETCODE/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -497,6 +499,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/Manojuio/LEETCODE/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/Manojuio/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Manojuio/LEETCODE/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0643-maximum-average-subarray-i](https://github.com/Manojuio/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
