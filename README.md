@@ -99,6 +99,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Manojuio/LEETCODE/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2788-split-strings-by-separator](https://github.com/Manojuio/LEETCODE/tree/master/2788-split-strings-by-separator) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Manojuio/LEETCODE/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Manojuio/LEETCODE/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Manojuio/LEETCODE/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Manojuio/LEETCODE/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Manojuio/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -167,6 +168,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [2295-replace-elements-in-an-array](https://github.com/Manojuio/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Manojuio/LEETCODE/tree/master/2367-number-of-arithmetic-triplets) |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/Manojuio/LEETCODE/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Manojuio/LEETCODE/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Manojuio/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Manojuio/LEETCODE/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/Manojuio/LEETCODE/tree/master/4038-count-integers-appearing-in-a-single-block) |
@@ -178,6 +180,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1221-split-a-string-in-balanced-strings](https://github.com/Manojuio/LEETCODE/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1399-count-largest-group](https://github.com/Manojuio/LEETCODE/tree/master/1399-count-largest-group) |
 | [1512-number-of-good-pairs](https://github.com/Manojuio/LEETCODE/tree/master/1512-number-of-good-pairs) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Manojuio/LEETCODE/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Manojuio/LEETCODE/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/Manojuio/LEETCODE/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## String
@@ -311,6 +314,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Manojuio/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Manojuio/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2233-maximum-product-after-k-increments](https://github.com/Manojuio/LEETCODE/tree/master/2233-maximum-product-after-k-increments) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Manojuio/LEETCODE/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Manojuio/LEETCODE/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Manojuio/LEETCODE/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Manojuio/LEETCODE/tree/master/3789-minimum-cost-to-acquire-required-items) |
