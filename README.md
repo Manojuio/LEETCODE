@@ -161,6 +161,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0387-first-unique-character-in-a-string](https://github.com/Manojuio/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Manojuio/LEETCODE/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0763-partition-labels](https://github.com/Manojuio/LEETCODE/tree/master/0763-partition-labels) |
+| [0767-reorganize-string](https://github.com/Manojuio/LEETCODE/tree/master/0767-reorganize-string) |
 | [1331-rank-transform-of-an-array](https://github.com/Manojuio/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/Manojuio/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 | [1399-count-largest-group](https://github.com/Manojuio/LEETCODE/tree/master/1399-count-largest-group) |
@@ -177,6 +178,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Manojuio/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
+| [0767-reorganize-string](https://github.com/Manojuio/LEETCODE/tree/master/0767-reorganize-string) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Manojuio/LEETCODE/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1399-count-largest-group](https://github.com/Manojuio/LEETCODE/tree/master/1399-count-largest-group) |
 | [1512-number-of-good-pairs](https://github.com/Manojuio/LEETCODE/tree/master/1512-number-of-good-pairs) |
@@ -196,6 +198,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0557-reverse-words-in-a-string-iii](https://github.com/Manojuio/LEETCODE/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0678-valid-parenthesis-string](https://github.com/Manojuio/LEETCODE/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/Manojuio/LEETCODE/tree/master/0763-partition-labels) |
+| [0767-reorganize-string](https://github.com/Manojuio/LEETCODE/tree/master/0767-reorganize-string) |
 | [0848-shifting-letters](https://github.com/Manojuio/LEETCODE/tree/master/0848-shifting-letters) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Manojuio/LEETCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Manojuio/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
@@ -276,6 +279,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0242-valid-anagram](https://github.com/Manojuio/LEETCODE/tree/master/0242-valid-anagram) |
 | [0274-h-index](https://github.com/Manojuio/LEETCODE/tree/master/0274-h-index) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Manojuio/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0767-reorganize-string](https://github.com/Manojuio/LEETCODE/tree/master/0767-reorganize-string) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Manojuio/LEETCODE/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1331-rank-transform-of-an-array](https://github.com/Manojuio/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Manojuio/LEETCODE/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
@@ -304,6 +308,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Manojuio/LEETCODE/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/Manojuio/LEETCODE/tree/master/0763-partition-labels) |
+| [0767-reorganize-string](https://github.com/Manojuio/LEETCODE/tree/master/0767-reorganize-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Manojuio/LEETCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Manojuio/LEETCODE/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Manojuio/LEETCODE/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
@@ -477,6 +482,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0767-reorganize-string](https://github.com/Manojuio/LEETCODE/tree/master/0767-reorganize-string) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Manojuio/LEETCODE/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1424-diagonal-traverse-ii](https://github.com/Manojuio/LEETCODE/tree/master/1424-diagonal-traverse-ii) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Manojuio/LEETCODE/tree/master/1648-sell-diminishing-valued-colored-balls) |
