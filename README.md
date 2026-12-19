@@ -45,6 +45,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0053-maximum-subarray](https://github.com/Manojuio/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0059-spiral-matrix-ii](https://github.com/Manojuio/LEETCODE/tree/master/0059-spiral-matrix-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Manojuio/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0139-word-break](https://github.com/Manojuio/LEETCODE/tree/master/0139-word-break) |
 | [0209-minimum-size-subarray-sum](https://github.com/Manojuio/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0216-combination-sum-iii](https://github.com/Manojuio/LEETCODE/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/Manojuio/LEETCODE/tree/master/0217-contains-duplicate) |
@@ -161,6 +162,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0001-two-sum](https://github.com/Manojuio/LEETCODE/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/Manojuio/LEETCODE/tree/master/0012-integer-to-roman) |
 | [0076-minimum-window-substring](https://github.com/Manojuio/LEETCODE/tree/master/0076-minimum-window-substring) |
+| [0139-word-break](https://github.com/Manojuio/LEETCODE/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/Manojuio/LEETCODE/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Manojuio/LEETCODE/tree/master/0142-linked-list-cycle-ii) |
 | [0217-contains-duplicate](https://github.com/Manojuio/LEETCODE/tree/master/0217-contains-duplicate) |
@@ -199,6 +201,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0032-longest-valid-parentheses](https://github.com/Manojuio/LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [0065-valid-number](https://github.com/Manojuio/LEETCODE/tree/master/0065-valid-number) |
 | [0076-minimum-window-substring](https://github.com/Manojuio/LEETCODE/tree/master/0076-minimum-window-substring) |
+| [0139-word-break](https://github.com/Manojuio/LEETCODE/tree/master/0139-word-break) |
 | [0242-valid-anagram](https://github.com/Manojuio/LEETCODE/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Manojuio/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Manojuio/LEETCODE/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -231,6 +234,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0032-longest-valid-parentheses](https://github.com/Manojuio/LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/Manojuio/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Manojuio/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0139-word-break](https://github.com/Manojuio/LEETCODE/tree/master/0139-word-break) |
 | [0678-valid-parenthesis-string](https://github.com/Manojuio/LEETCODE/tree/master/0678-valid-parenthesis-string) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Manojuio/LEETCODE/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Manojuio/LEETCODE/tree/master/1235-maximum-profit-in-job-scheduling) |
@@ -577,6 +581,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Memoization
 |  |
 | ------- |
+| [0139-word-break](https://github.com/Manojuio/LEETCODE/tree/master/0139-word-break) |
 | [1387-sort-integers-by-the-power-value](https://github.com/Manojuio/LEETCODE/tree/master/1387-sort-integers-by-the-power-value) |
 | [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/Manojuio/LEETCODE/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
 ## Minimum Spanning Tree
@@ -664,4 +669,12 @@ Created with passion for problem solving, clean code, and continuous learning.
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Manojuio/LEETCODE/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Manojuio/LEETCODE/tree/master/0142-linked-list-cycle-ii) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Manojuio/LEETCODE/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Manojuio/LEETCODE/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
