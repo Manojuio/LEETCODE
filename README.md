@@ -347,6 +347,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Linked List
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/Manojuio/LEETCODE/tree/master/0206-reverse-linked-list) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Manojuio/LEETCODE/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Manojuio/LEETCODE/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Number Theory
@@ -642,6 +643,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/Manojuio/LEETCODE/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Manojuio/LEETCODE/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Manojuio/LEETCODE/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Manojuio/LEETCODE/tree/master/0342-power-of-four) |
