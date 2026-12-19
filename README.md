@@ -351,6 +351,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Manojuio/LEETCODE/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Manojuio/LEETCODE/tree/master/0142-linked-list-cycle-ii) |
+| [0203-remove-linked-list-elements](https://github.com/Manojuio/LEETCODE/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Manojuio/LEETCODE/tree/master/0206-reverse-linked-list) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Manojuio/LEETCODE/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Manojuio/LEETCODE/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
@@ -649,6 +650,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Recursion
 |  |
 | ------- |
+| [0203-remove-linked-list-elements](https://github.com/Manojuio/LEETCODE/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Manojuio/LEETCODE/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Manojuio/LEETCODE/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Manojuio/LEETCODE/tree/master/0326-power-of-three) |
