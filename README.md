@@ -124,6 +124,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Manojuio/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/Manojuio/LEETCODE/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/Manojuio/LEETCODE/tree/master/0048-rotate-image) |
 | [0231-power-of-two](https://github.com/Manojuio/LEETCODE/tree/master/0231-power-of-two) |
@@ -353,6 +354,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Manojuio/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0141-linked-list-cycle](https://github.com/Manojuio/LEETCODE/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Manojuio/LEETCODE/tree/master/0142-linked-list-cycle-ii) |
 | [0203-remove-linked-list-elements](https://github.com/Manojuio/LEETCODE/tree/master/0203-remove-linked-list-elements) |
@@ -655,6 +657,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Manojuio/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0203-remove-linked-list-elements](https://github.com/Manojuio/LEETCODE/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Manojuio/LEETCODE/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Manojuio/LEETCODE/tree/master/0231-power-of-two) |
