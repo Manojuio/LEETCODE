@@ -60,6 +60,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0704-binary-search](https://github.com/Manojuio/LEETCODE/tree/master/0704-binary-search) |
 | [0832-flipping-an-image](https://github.com/Manojuio/LEETCODE/tree/master/0832-flipping-an-image) |
 | [0848-shifting-letters](https://github.com/Manojuio/LEETCODE/tree/master/0848-shifting-letters) |
+| [0875-koko-eating-bananas](https://github.com/Manojuio/LEETCODE/tree/master/0875-koko-eating-bananas) |
 | [0941-valid-mountain-array](https://github.com/Manojuio/LEETCODE/tree/master/0941-valid-mountain-array) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Manojuio/LEETCODE/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Manojuio/LEETCODE/tree/master/1235-maximum-profit-in-job-scheduling) |
@@ -281,6 +282,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0209-minimum-size-subarray-sum](https://github.com/Manojuio/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/Manojuio/LEETCODE/tree/master/0275-h-index-ii) |
 | [0704-binary-search](https://github.com/Manojuio/LEETCODE/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/Manojuio/LEETCODE/tree/master/0875-koko-eating-bananas) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Manojuio/LEETCODE/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Manojuio/LEETCODE/tree/master/1648-sell-diminishing-valued-colored-balls) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Manojuio/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
