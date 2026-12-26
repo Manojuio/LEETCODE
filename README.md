@@ -110,6 +110,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [2788-split-strings-by-separator](https://github.com/Manojuio/LEETCODE/tree/master/2788-split-strings-by-separator) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Manojuio/LEETCODE/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Manojuio/LEETCODE/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3075-maximize-happiness-of-selected-children](https://github.com/Manojuio/LEETCODE/tree/master/3075-maximize-happiness-of-selected-children) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Manojuio/LEETCODE/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Manojuio/LEETCODE/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Manojuio/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -320,6 +321,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [2089-find-target-indices-after-sorting-array](https://github.com/Manojuio/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/Manojuio/LEETCODE/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Manojuio/LEETCODE/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3075-maximize-happiness-of-selected-children](https://github.com/Manojuio/LEETCODE/tree/master/3075-maximize-happiness-of-selected-children) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Manojuio/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Manojuio/LEETCODE/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/Manojuio/LEETCODE/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
@@ -351,6 +353,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Manojuio/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2233-maximum-product-after-k-increments](https://github.com/Manojuio/LEETCODE/tree/master/2233-maximum-product-after-k-increments) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Manojuio/LEETCODE/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3075-maximize-happiness-of-selected-children](https://github.com/Manojuio/LEETCODE/tree/master/3075-maximize-happiness-of-selected-children) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Manojuio/LEETCODE/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Manojuio/LEETCODE/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Manojuio/LEETCODE/tree/master/3789-minimum-cost-to-acquire-required-items) |
