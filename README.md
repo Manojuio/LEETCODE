@@ -75,6 +75,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Manojuio/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Manojuio/LEETCODE/tree/master/1584-min-cost-to-connect-all-points) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Manojuio/LEETCODE/tree/master/1648-sell-diminishing-valued-colored-balls) |
+| [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Manojuio/LEETCODE/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Manojuio/LEETCODE/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Manojuio/LEETCODE/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1879-minimum-xor-sum-of-two-arrays](https://github.com/Manojuio/LEETCODE/tree/master/1879-minimum-xor-sum-of-two-arrays) |
@@ -286,6 +287,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0875-koko-eating-bananas](https://github.com/Manojuio/LEETCODE/tree/master/0875-koko-eating-bananas) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Manojuio/LEETCODE/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Manojuio/LEETCODE/tree/master/1648-sell-diminishing-valued-colored-balls) |
+| [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Manojuio/LEETCODE/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Manojuio/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/Manojuio/LEETCODE/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Manojuio/LEETCODE/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
