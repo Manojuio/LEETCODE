@@ -507,6 +507,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | ------- |
 | [0231-power-of-two](https://github.com/Manojuio/LEETCODE/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Manojuio/LEETCODE/tree/master/0342-power-of-four) |
+| [0461-hamming-distance](https://github.com/Manojuio/LEETCODE/tree/master/0461-hamming-distance) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Manojuio/LEETCODE/tree/master/0779-k-th-symbol-in-grammar) |
 | [0832-flipping-an-image](https://github.com/Manojuio/LEETCODE/tree/master/0832-flipping-an-image) |
 | [1879-minimum-xor-sum-of-two-arrays](https://github.com/Manojuio/LEETCODE/tree/master/1879-minimum-xor-sum-of-two-arrays) |
