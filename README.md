@@ -145,6 +145,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Manojuio/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Manojuio/LEETCODE/tree/master/0779-k-th-symbol-in-grammar) |
 | [1154-day-of-the-year](https://github.com/Manojuio/LEETCODE/tree/master/1154-day-of-the-year) |
+| [1227-airplane-seat-assignment-probability](https://github.com/Manojuio/LEETCODE/tree/master/1227-airplane-seat-assignment-probability) |
 | [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/Manojuio/LEETCODE/tree/master/1317-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manojuio/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1399-count-largest-group](https://github.com/Manojuio/LEETCODE/tree/master/1399-count-largest-group) |
@@ -255,6 +256,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0410-split-array-largest-sum](https://github.com/Manojuio/LEETCODE/tree/master/0410-split-array-largest-sum) |
 | [0678-valid-parenthesis-string](https://github.com/Manojuio/LEETCODE/tree/master/0678-valid-parenthesis-string) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Manojuio/LEETCODE/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
+| [1227-airplane-seat-assignment-probability](https://github.com/Manojuio/LEETCODE/tree/master/1227-airplane-seat-assignment-probability) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Manojuio/LEETCODE/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Manojuio/LEETCODE/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1387-sort-integers-by-the-power-value](https://github.com/Manojuio/LEETCODE/tree/master/1387-sort-integers-by-the-power-value) |
@@ -533,6 +535,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Brainteaser
 |  |
 | ------- |
+| [1227-airplane-seat-assignment-probability](https://github.com/Manojuio/LEETCODE/tree/master/1227-airplane-seat-assignment-probability) |
 | [2396-strictly-palindromic-number](https://github.com/Manojuio/LEETCODE/tree/master/2396-strictly-palindromic-number) |
 ## Heap (Priority Queue)
 |  |
@@ -716,4 +719,8 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Manojuio/LEETCODE/tree/master/0139-word-break) |
+## Probability and Statistics
+|  |
+| ------- |
+| [1227-airplane-seat-assignment-probability](https://github.com/Manojuio/LEETCODE/tree/master/1227-airplane-seat-assignment-probability) |
 <!---LeetCode Topics End-->
