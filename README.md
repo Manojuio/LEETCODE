@@ -126,6 +126,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [3842-toggle-light-bulbs](https://github.com/Manojuio/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Manojuio/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Manojuio/LEETCODE/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Manojuio/LEETCODE/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/Manojuio/LEETCODE/tree/master/4010-maximize-pair-strength-using-gcd) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/Manojuio/LEETCODE/tree/master/4038-count-integers-appearing-in-a-single-block) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Manojuio/LEETCODE/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
@@ -579,6 +580,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [2270-number-of-ways-to-split-array](https://github.com/Manojuio/LEETCODE/tree/master/2270-number-of-ways-to-split-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Manojuio/LEETCODE/tree/master/3364-minimum-positive-sum-subarray) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Manojuio/LEETCODE/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Manojuio/LEETCODE/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Divide and Conquer
 |  |
 | ------- |
