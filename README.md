@@ -210,6 +210,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## String
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Manojuio/LEETCODE/tree/master/0010-regular-expression-matching) |
 | [0012-integer-to-roman](https://github.com/Manojuio/LEETCODE/tree/master/0012-integer-to-roman) |
 | [0032-longest-valid-parentheses](https://github.com/Manojuio/LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [0065-valid-number](https://github.com/Manojuio/LEETCODE/tree/master/0065-valid-number) |
@@ -244,6 +245,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Manojuio/LEETCODE/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/Manojuio/LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/Manojuio/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Manojuio/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -687,6 +689,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Manojuio/LEETCODE/tree/master/0002-add-two-numbers) |
+| [0010-regular-expression-matching](https://github.com/Manojuio/LEETCODE/tree/master/0010-regular-expression-matching) |
 | [0203-remove-linked-list-elements](https://github.com/Manojuio/LEETCODE/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Manojuio/LEETCODE/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Manojuio/LEETCODE/tree/master/0231-power-of-two) |
