@@ -245,6 +245,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Manojuio/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2788-split-strings-by-separator](https://github.com/Manojuio/LEETCODE/tree/master/2788-split-strings-by-separator) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Manojuio/LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Manojuio/LEETCODE/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Manojuio/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3794-reverse-string-prefix](https://github.com/Manojuio/LEETCODE/tree/master/3794-reverse-string-prefix) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Manojuio/LEETCODE/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -517,6 +518,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1879-minimum-xor-sum-of-two-arrays](https://github.com/Manojuio/LEETCODE/tree/master/1879-minimum-xor-sum-of-two-arrays) |
 | [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Manojuio/LEETCODE/tree/master/2433-find-the-original-array-of-prefix-xor) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Manojuio/LEETCODE/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Manojuio/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Two Pointers
 |  |
@@ -660,6 +662,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | ------- |
 | [0216-combination-sum-iii](https://github.com/Manojuio/LEETCODE/tree/master/0216-combination-sum-iii) |
 | [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Manojuio/LEETCODE/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bitmask
 |  |
 | ------- |
