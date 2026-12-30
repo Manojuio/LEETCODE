@@ -86,6 +86,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Manojuio/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Manojuio/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Manojuio/LEETCODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Manojuio/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/Manojuio/LEETCODE/tree/master/2057-smallest-index-with-equal-value) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Manojuio/LEETCODE/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2079-watering-plants](https://github.com/Manojuio/LEETCODE/tree/master/2079-watering-plants) |
@@ -190,6 +191,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1357-apply-discount-every-n-orders](https://github.com/Manojuio/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 | [1399-count-largest-group](https://github.com/Manojuio/LEETCODE/tree/master/1399-count-largest-group) |
 | [1512-number-of-good-pairs](https://github.com/Manojuio/LEETCODE/tree/master/1512-number-of-good-pairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Manojuio/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Manojuio/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Manojuio/LEETCODE/tree/master/2367-number-of-arithmetic-triplets) |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/Manojuio/LEETCODE/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
@@ -207,6 +209,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1221-split-a-string-in-balanced-strings](https://github.com/Manojuio/LEETCODE/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1399-count-largest-group](https://github.com/Manojuio/LEETCODE/tree/master/1399-count-largest-group) |
 | [1512-number-of-good-pairs](https://github.com/Manojuio/LEETCODE/tree/master/1512-number-of-good-pairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Manojuio/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/Manojuio/LEETCODE/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Manojuio/LEETCODE/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/Manojuio/LEETCODE/tree/master/4038-count-integers-appearing-in-a-single-block) |
@@ -237,6 +240,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Manojuio/LEETCODE/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Manojuio/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/Manojuio/LEETCODE/tree/master/2000-reverse-prefix-of-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Manojuio/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Manojuio/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Manojuio/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2788-split-strings-by-separator](https://github.com/Manojuio/LEETCODE/tree/master/2788-split-strings-by-separator) |
