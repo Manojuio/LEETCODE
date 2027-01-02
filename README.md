@@ -103,6 +103,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [2295-replace-elements-in-an-array](https://github.com/Manojuio/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Manojuio/LEETCODE/tree/master/2367-number-of-arithmetic-triplets) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/Manojuio/LEETCODE/tree/master/2373-largest-local-values-in-a-matrix) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/Manojuio/LEETCODE/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Manojuio/LEETCODE/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/Manojuio/LEETCODE/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/Manojuio/LEETCODE/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
@@ -476,6 +477,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1992-find-all-groups-of-farmland](https://github.com/Manojuio/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Manojuio/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/Manojuio/LEETCODE/tree/master/2373-largest-local-values-in-a-matrix) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/Manojuio/LEETCODE/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2614-prime-in-diagonal](https://github.com/Manojuio/LEETCODE/tree/master/2614-prime-in-diagonal) |
 | [2643-row-with-maximum-ones](https://github.com/Manojuio/LEETCODE/tree/master/2643-row-with-maximum-ones) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Manojuio/LEETCODE/tree/master/2658-maximum-number-of-fish-in-a-grid) |
@@ -599,6 +601,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Manojuio/LEETCODE/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [2256-minimum-average-difference](https://github.com/Manojuio/LEETCODE/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/Manojuio/LEETCODE/tree/master/2270-number-of-ways-to-split-array) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/Manojuio/LEETCODE/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Manojuio/LEETCODE/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Manojuio/LEETCODE/tree/master/3364-minimum-positive-sum-subarray) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Manojuio/LEETCODE/tree/master/3737-count-subarrays-with-majority-element-i) |
