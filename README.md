@@ -66,6 +66,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Manojuio/LEETCODE/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Manojuio/LEETCODE/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1310-xor-queries-of-a-subarray](https://github.com/Manojuio/LEETCODE/tree/master/1310-xor-queries-of-a-subarray) |
+| [1314-matrix-block-sum](https://github.com/Manojuio/LEETCODE/tree/master/1314-matrix-block-sum) |
 | [1331-rank-transform-of-an-array](https://github.com/Manojuio/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Manojuio/LEETCODE/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manojuio/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
@@ -472,6 +473,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0498-diagonal-traverse](https://github.com/Manojuio/LEETCODE/tree/master/0498-diagonal-traverse) |
 | [0695-max-area-of-island](https://github.com/Manojuio/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0832-flipping-an-image](https://github.com/Manojuio/LEETCODE/tree/master/0832-flipping-an-image) |
+| [1314-matrix-block-sum](https://github.com/Manojuio/LEETCODE/tree/master/1314-matrix-block-sum) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Manojuio/LEETCODE/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Manojuio/LEETCODE/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [1992-find-all-groups-of-farmland](https://github.com/Manojuio/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
@@ -596,6 +598,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0410-split-array-largest-sum](https://github.com/Manojuio/LEETCODE/tree/master/0410-split-array-largest-sum) |
 | [0848-shifting-letters](https://github.com/Manojuio/LEETCODE/tree/master/0848-shifting-letters) |
 | [1310-xor-queries-of-a-subarray](https://github.com/Manojuio/LEETCODE/tree/master/1310-xor-queries-of-a-subarray) |
+| [1314-matrix-block-sum](https://github.com/Manojuio/LEETCODE/tree/master/1314-matrix-block-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manojuio/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Manojuio/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Manojuio/LEETCODE/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
