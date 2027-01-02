@@ -65,6 +65,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0941-valid-mountain-array](https://github.com/Manojuio/LEETCODE/tree/master/0941-valid-mountain-array) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Manojuio/LEETCODE/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Manojuio/LEETCODE/tree/master/1235-maximum-profit-in-job-scheduling) |
+| [1310-xor-queries-of-a-subarray](https://github.com/Manojuio/LEETCODE/tree/master/1310-xor-queries-of-a-subarray) |
 | [1331-rank-transform-of-an-array](https://github.com/Manojuio/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Manojuio/LEETCODE/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manojuio/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
@@ -516,6 +517,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0461-hamming-distance](https://github.com/Manojuio/LEETCODE/tree/master/0461-hamming-distance) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Manojuio/LEETCODE/tree/master/0779-k-th-symbol-in-grammar) |
 | [0832-flipping-an-image](https://github.com/Manojuio/LEETCODE/tree/master/0832-flipping-an-image) |
+| [1310-xor-queries-of-a-subarray](https://github.com/Manojuio/LEETCODE/tree/master/1310-xor-queries-of-a-subarray) |
 | [1879-minimum-xor-sum-of-two-arrays](https://github.com/Manojuio/LEETCODE/tree/master/1879-minimum-xor-sum-of-two-arrays) |
 | [1947-maximum-compatibility-score-sum](https://github.com/Manojuio/LEETCODE/tree/master/1947-maximum-compatibility-score-sum) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Manojuio/LEETCODE/tree/master/2433-find-the-original-array-of-prefix-xor) |
@@ -591,6 +593,7 @@ Created with passion for problem solving, clean code, and continuous learning.
 | [0209-minimum-size-subarray-sum](https://github.com/Manojuio/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0410-split-array-largest-sum](https://github.com/Manojuio/LEETCODE/tree/master/0410-split-array-largest-sum) |
 | [0848-shifting-letters](https://github.com/Manojuio/LEETCODE/tree/master/0848-shifting-letters) |
+| [1310-xor-queries-of-a-subarray](https://github.com/Manojuio/LEETCODE/tree/master/1310-xor-queries-of-a-subarray) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Manojuio/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Manojuio/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Manojuio/LEETCODE/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
